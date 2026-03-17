@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPPH-Sim     </title>
+    <style>
+        /* ตั้งค่าพื้นฐาน */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        body {
+            background-color: #f0f8ff;
+            color: #333;
+        }
+
+        /* ส่วนหัว (Hero Section) */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url(https://thebrothersign.com/wp-content/uploads/2022/12/%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%9A%E0%B8%B2%E0%B8%A5-1.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        /* เมนูนำทาง */
+        nav {
+            background: #0077be;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* ส่วนเนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0077be;
+        }
+
+        /* ตารางรูปภาพ(Grid) */
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+            color: #005a8d;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 20px;
+            background: #0077be;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Medical Simulator</h1>
+        <p>เป็นศูนย์แพทยศาสตร์ศึกษา ที่ดำเนินการฝึกอบรมนักศึกษาแพทย์ชั้นคลินิคและแพทย์ผู้เชี่ยวชาญเฉพาะทางที่มีศักยภาพสูง </p>
+        <p> มีงานวิจัยด้านการแพทย์ที่ได้รับการยอมรับในระดับประเทศ (SPPH-Sim center)</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">หน้าแรก</a></li>
+            <li><a href="form.html">หุ่นจำลองทางการแพทย์</a></li>
+            <li><a href="index.html">จองใช้งาน</a></li>
+            <li><a href="Contact.html">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">About SPPH-Sim</h2>
+        
+        <div class="destination-grid">
+            <div class="card">
+                <img src="สูติ.jpg" alt="กุมาร">
+                <div class="card-content">
+                    <h3>หัตถการทางกุมารเวชศาสตร์</h3>
+                    <p>เพื่อให้นักศึกษาแพทย์ได้ฝึกทักษะทางคลินิก เช่น ทักษะการตรวจร่างกาย ทักษะการซักประวัติ และทักษะการทำหัตถการโดยหุ่นจำลองได้อย่างถูกต้อง ปลอดภัยและได้มาตรฐานก่อนขึ้นปฏิบัติงานกับผู้ป่วยจริง</p>
+                    
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="สูติ 1.jpg" alt="สูติ">
+                <div class="card-content">
+                    <h3>ฝึกปฏิบัติจริงกับหุ่นจำลอง</h3>
+                    <p>เพื่อให้นักศึกษาแพทย์มีการทบทวนความรู้และเพิ่มพูนประสบการณ์ปฏิบัติงานทางคลินิกได้ตามเกณฑ์ สร้างความเชื่อมั่นในการปฏิบัติงานได้ด้วยตนเอง</p>
+                    
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="สูติ 3.jpg" alt="สูติ">
+                <div class="card-content">
+                    <h3>การจัดโครงการอบรม</h3>
+                    <p>เพื่อจัดอบรมโครงการทางวิชาการแก่นักศึกษาแพทย์และบุคลากรทางการแพทย์ในการฝึกทักษะทางคลินิก ทั้งในและนอกเวลาราชการ</p>
+                    
+                </div>
+            </div>
+            <title>Video Bottom Center</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content {
+            flex: 1; /* ดันเนื้อหาขึ้นข้างบน */
+            padding: 20px;
+        }
+
+        .video-container {
+            display: flex;
+            justify-content: center; /* จัดกลางแนวนอน */
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+
+    </div>
+
+    <!-- วิดีโออยู่ท้ายหน้า -->
+    <div class="video-container">
+        <video width="640" height="360" controls>
+            <source src="VTR MASTER HD 061164.mp4" type="video/mp4">
+            
+        </video>
+    </div>
+        </div>
+    </div>
+<footer>
+        <p>&copy; ศูนย์ฝึกทักษะทางคลินิกและสถาณการณ์จำลองทางการแพทย์ (SPPH-Sim center)   </p>
+        <p>&copy; โทร 024600000 ต่อ 41484   </p>
+    </footer>
+
+</body>
+</html>
